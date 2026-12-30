@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Book | Silvester Icut</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="nav" aria-label="Main"><div class="nwrap">
+<a class="brand" href="index.html"><img class="nlogo" src="images/logo.png" alt="">Silvester Icut</a>
+<div class="links"><a href="index.html">Home</a><a href="book.html" aria-current="page">Book</a><a href="why.html">Why us</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div>
+<a class="cta" href="book.html">Book now</a>
+<button class="mbtn" id="mbtn" type="button" aria-expanded="false" aria-controls="menu">Menu <span aria-hidden="true">☰</span></button>
+<div class="menu" id="menu" hidden><a href="index.html">Home</a><a href="book.html" aria-current="page">Book</a><a href="why.html">Why us</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div></div></nav>
+<main>
+<section class="band" id="book"><div class="wrap">
+<div class="head"><div><h2>Book your time.</h2><p>Open Mon to Fri 09:00 to 18:00, weekends and holidays 09:00 to 16:00.</p></div></div>
+<div class="panel"><div class="bgrid">
+<div><h3><b>1</b>Choose services</h3><div class="svc" id="svc"></div></div>
+<div><h3><b>2</b>Pick a day and time</h3><div class="days" id="days"></div><p class="sub" id="tl">Choose a day to see times</p><div class="times" id="times"></div></div>
+<div class="sum"><h3><b>3</b>Your booking</h3>
+<dl><dt>Services</dt><dd id="sS">None selected</dd><dt>Date</dt><dd id="sD">Not chosen</dd><dt>Time</dt><dd id="sT">Not chosen</dd></dl>
+<div class="tot"><span>Total</span><b id="sP">R0</b></div>
+<input id="nm" placeholder="Your name" autocomplete="name" aria-label="Your name">
+<input id="ph" type="tel" inputmode="tel" placeholder="Your cell number" autocomplete="tel" aria-label="Your cell number">
+<a class="pill lg" id="go" href="#" aria-disabled="true">Send on WhatsApp</a>
+<p id="hint">Choose a service, day, time and add your name.</p></div>
+</div></div></div></section>
+</main>
+<footer><div class="wrap">
+<div class="fgrid">
+<div><a class="brand" href="index.html">Silvester Icut</a><p>More than a cut. A barbershop for men who care about the details.</p></div>
+<div><h3>Navigate</h3><ul><li><a href="book.html">Book</a></li><li><a href="why.html">Why us</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="https://instagram.com/silvester_icut" rel="noopener">Instagram</a></li></ul></div>
+<div><h3>Contact</h3><ul><li><a href="https://wa.me/27620939519" rel="noopener">WhatsApp 062 093 9519</a></li><li><a href="tel:+27607715592">Call 060 771 5592</a></li><li><a href="mailto:james@silvestericut.online">james@silvestericut.online</a></li><li>201 Corobay Avenue, Waterkloof Glen</li></ul></div>
+<div><h3>Opening hours</h3><ul><li>Mon to Fri: 09:00 to 18:00</li><li>Weekends and holidays: 09:00 to 16:00</li><li><a href="https://wa.me/27620939519?text=Hi%20Silvester%20Icut%2C%20I%27d%20like%20to%20ask%20about%20a%20house%20call%20or%20event." rel="noopener" style="color:var(--link)">House calls and events: message us</a></li></ul></div>
+</div>
+<div class="copy">© Silvester Icut. All rights reserved.</div>
+</div></footer>
+<div class="bar" id="bar" hidden><div><b id="bt">R0</b><span id="bc"></span></div><button type="button" id="bn">Continue</button></div>
+<script src="script.js"></script>
+</body>
+</html>
